@@ -1,0 +1,17 @@
+target/
+.idea/
+.vscode/
+*.iml
+.env
+*.log
+# Environment and secrets
+.env.*
+!.env.example
+
+# Java build files
+*.class
+*.jar
+*.war
+
+# IDE
+.metadata/
